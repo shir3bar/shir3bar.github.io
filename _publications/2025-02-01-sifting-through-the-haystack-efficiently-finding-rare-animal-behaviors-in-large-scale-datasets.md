@@ -8,8 +8,8 @@ date: 2025-02-01
 venue: 'Proceedings of the Winter Conference on Applications of Computer Vision (WACV)'
 slidesurl: #''
 paperurl: 'https://openaccess.thecvf.com/content/WACV2025/papers/Bar_Sifting_through_the_Haystack_-_Efficiently_Finding_Rare_Animal_Behaviors_WACV_2025_paper.pdf'
-bibtexurl: 'http://shir3bar.github.io/files/bibtex3.bib'
-citation: 'Bar, Shir; Hirschorn, Or; Holzman, Roi; Avidan, Shai. (2025). "Sifting through the Haystack - Efficiently Finding Rare Animal Behaviors in Large-Scale Datasets." <i>Proceedings of the Winter Conference on Applications of Computer Vision (WACV)</i>. 6290-6299.'
+bibtexurl: '/files/bibtex3.bib'
+citation: 'Bar, Shir; Hirschorn, Or; Holzman, Roi; Avidan, Shai. (2025). "Sifting through the Haystack - Efficiently Finding Rare Animal Behaviors in Large-Scale Datasets." <i>Proceedings of the Winter Conference on Applications of Computer Vision (WACV)</i>. 6290-6299. <a href="https://doi.org/10.1109/WACV61041.2025.00613">doi:10.1109/WACV61041.2025.00613</a>'
 ---
 [pdf](/files/Bar_Sifting_through_the_Haystack_-_Efficiently_Finding_Rare_Animal_Behaviors_WACV_2025_paper.pdf) |
 [supplementary](/files/Bar_Sifting_through_the_WACV_2025_supplemental.pdf) 

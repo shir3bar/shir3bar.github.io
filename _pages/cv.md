@@ -8,20 +8,23 @@ redirect_from:
 ---
 
 {% include base_path %}
-[PDF version](/files/Shir%20Bar%20-%20%20CV%202025.pdf)
+[2025 CV (PDF)](/files/Shir%20Bar%20-%20%20CV%202025.pdf)
 
 Education
 ======
-* **Ph.D** at Tel Aviv University's School of Zoology, advised by  Prof. Roi Holzman (Zoology) & Prof. Shai Avidan (Electrical Engineering), 2020-2026 (expected), GPA: 97  
-  * Investigating the use of computer vision algorithms to identify rare, fitness-determining behaviors in ecological video data.
+* **Ph.D. in Zoology**, Tel Aviv University, 2020–2026. Co-advisors Prof. Roi Holzman (Zoology) and Prof. Shai Avidan (Electrical Engineering). GPA 97.
+  * Investigated how computer vision can identify rare, fitness-determining behaviors in ecological video data.
 
-* **M.Sc** in Ecology, Evolution & Behavior, the department for Ecology, Evolution and Behavior at the Hebrew University of Jerusalem, advised by Prof. Amatzia Genin, 2016 – 2018, (magna cum laude), GPA: 93.8  
-  * Quantifying the Harvesting Cost of Grouping in a site-attached reef fish (*Pseudoanthias squamipinnis*). Led a two-year in-situ reef fish study. Developed MATLAB/R analysis pipelines.
+* **M.Sc. in Ecology, Evolution and Behavior**, Hebrew University of Jerusalem, 2016–2018. Advisor Prof. Amatzia Genin. Magna cum laude, GPA 93.8.
+  * Led a two-year field study of the harvesting cost of grouping in a site-attached reef fish (*Pseudoanthias squamipinnis*) and developed analysis pipelines in MATLAB and R.
 
-* **B.Sc** in Biology and Cognitive Science, Hebrew University of Jerusalem, 2013–2016, (magna cum laude), GPA: 92.28  
+* **B.Sc. in Biology and Cognitive Science**, Hebrew University of Jerusalem, 2013–2016. Magna cum laude, GPA 92.28.
 
 Awards & Grants
 ======
+* **Postdoctoral Fellowship for Marine Sciences**, Israeli Council of Higher Education (CHE / VATAT)
+* **2026** — Best Talk, Mind-IL Ecology & Conservation Biology Conference
+* **2025** — Best Talk, Israeli Association for Aquatic Sciences and Ruppin Academic Center Joint Meeting
 * **2023** — Research fellowship by the Mediterranean Sea Research Center of Israel (MERCI)
 * **2021** — IDSI - Access and Usage of Cloud Resources by Graduate Students
 * **2021** — Microsoft AI for Earth Grant
@@ -31,17 +34,18 @@ Awards & Grants
 Professional Experience
 ======
 
+* **Postdoctoral Fellow**, Beery Lab, MIT Computer Science and Artificial Intelligence Laboratory (CSAIL)
+  * Work with Prof. Sara Beery on methods for the detection of rare behaviors in large-scale movement datasets.
+
 * **2020–Present**  **Volunteer Whale Shark Project Manager**, Sharks in Israel NGO  
   * Lead whale shark data management and individual re-identification via WildMe's Wildbook platform 
   * Contributing to new discoveries in the Red Sea region.
 
-* **2020 Jul-Sep** **Research Assistant** at Prof. Roi Holzman’s Lab, Zoology School, Tel Aviv University
-  * Part of a project to build computer vision system for analysis of fish larvae behavior from video. 
-  * Developed a video pre-processing pipeline using OpenCV and Python. 
-  * Additionally, I created Graphical User Interface to ease the pre-processing and labeling workflows.
+* **July–September 2020** — **Research Assistant**, Prof. Roi Holzman’s lab, School of Zoology, Tel Aviv University
+  * Built a video preprocessing pipeline in Python and OpenCV and developed a graphical interface for preprocessing and labeling footage of larval fish behavior.
 
 * **2019** **Marine Biologist**, Love the Oceans NGO, Mozambique  
-  * Led the Consevation Adventure Program 
+  * Led the Conservation Adventure Program.
   * Instructed a diverse group of international volunteers and ensured program delivery in high-pressure settings.
 
 * **2015–2018** **TA**, Courses at the Interuniversity Institute for Marine Sciences, Eilat  
