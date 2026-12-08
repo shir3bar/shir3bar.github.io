@@ -10,6 +10,11 @@ redirect_from:
 {% include base_path %}
 [2025 CV (PDF)](/files/Shir%20Bar%20-%20%20CV%202025.pdf)
 
+Current Research Experience
+======
+* **2026–present** — **Postdoctoral Fellow**, Beery Lab, MIT Computer Science and Artificial Intelligence Laboratory (CSAIL)
+  * Develop methods to distinguish data errors from genuine rare behaviors in large-scale animal movement datasets with Prof. Sara Beery.
+
 Education
 ======
 * **Ph.D. in Zoology**, Tel Aviv University, 2020–2026. Co-advisors Prof. Roi Holzman (Zoology) and Prof. Shai Avidan (Electrical Engineering). GPA 97.
@@ -22,7 +27,7 @@ Education
 
 Awards & Grants
 ======
-* **Postdoctoral Fellowship for Marine Sciences**, Israeli Council of Higher Education (CHE / VATAT)
+* **2026–2027** — Postdoctoral Fellowship for Marine Sciences, Israeli Council of Higher Education (CHE / VATAT)
 * **2026** — Best Talk, Mind-IL Ecology & Conservation Biology Conference
 * **2025** — Best Talk, Israeli Association for Aquatic Sciences and Ruppin Academic Center Joint Meeting
 * **2023** — Research fellowship by the Mediterranean Sea Research Center of Israel (MERCI)
@@ -33,9 +38,6 @@ Awards & Grants
 
 Professional Experience
 ======
-
-* **Postdoctoral Fellow**, Beery Lab, MIT Computer Science and Artificial Intelligence Laboratory (CSAIL)
-  * Work with Prof. Sara Beery on methods for the detection of rare behaviors in large-scale movement datasets.
 
 * **2020–Present**  **Volunteer Whale Shark Project Manager**, Sharks in Israel NGO  
   * Lead whale shark data management and individual re-identification via WildMe's Wildbook platform 
