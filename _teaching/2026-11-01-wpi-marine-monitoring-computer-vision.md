@@ -8,4 +8,4 @@ date: 2026-11-01
 date_label: "November 2026"
 ---
 
-I taught this session in the **AI & Sustainability** course, coordinated by Elisabeth Stoddard.
+Taught a session in the **AI & Sustainability** course, coordinated by Professor Elisabeth Stoddard.
