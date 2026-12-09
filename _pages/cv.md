@@ -8,7 +8,7 @@ redirect_from:
 ---
 
 {% include base_path %}
-[2025 CV (PDF)](/files/Shir%20Bar%20-%20%20CV%202025.pdf)
+[2026 CV (PDF)](/files/shirbar-cv-2026.pdf)
 
 Current Research Experience
 ======
