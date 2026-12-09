@@ -65,12 +65,24 @@ Skills
 - **Languages**: Hebrew (native), English (fluent), Spanish (conversational)
 
 
-Publications
+{% assign publications_by_date = site.publications | sort: "date" %}
+{% assign published_work = publications_by_date | where_exp: "post", "post.category != 'preprints'" %}
+{% assign preprints = publications_by_date | where: "category", "preprints" %}
+
+Published Work
 ======
-  <ul>{% for post in site.publications reversed %}
+  <ul>{% for post in published_work reversed %}
     {% include archive-single-cv.html %}
   {% endfor %}</ul>
-  
+
+{% if preprints.size > 0 %}
+Preprints
+======
+  <ul>{% for post in preprints reversed %}
+    {% include archive-single-cv.html %}
+  {% endfor %}</ul>
+{% endif %}
+
 Talks
 ======
   <ul>{% for post in site.talks reversed %}

@@ -12,6 +12,17 @@ author_profile: true
 {% include base_path %}
 
 {% assign publications_by_date = site.publications | sort: "date" %}
-{% for post in publications_by_date reversed %}
+{% assign published_work = publications_by_date | where_exp: "post", "post.category != 'preprints'" %}
+{% assign preprints = publications_by_date | where: "category", "preprints" %}
+
+<h2>Published Work</h2>
+{% for post in published_work reversed %}
   {% include archive-single.html %}
 {% endfor %}
+
+{% if preprints.size > 0 %}
+  <h2>Preprints</h2>
+  {% for post in preprints reversed %}
+    {% include archive-single.html %}
+  {% endfor %}
+{% endif %}
